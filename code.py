@@ -1,7 +1,3 @@
-# Polygon Area Calculator
-
-## Description
-
 Polygon Area Calculator is a Python project focused on object-oriented programming (OOP).
 
 The project creates two classes:
@@ -27,7 +23,6 @@ The project includes:
 - Custom object string representation
 
 ## Classes
-
 ### Rectangle Class
 
 The Rectangle class represents a rectangle shape.
@@ -84,4 +79,4 @@ This project helps practice Python object-oriented programming by building reusa
 
 ## Author
 
-Your Name
+Reda Baba
